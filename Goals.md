@@ -1,4 +1,4 @@
-What do we want to achieve?
+What do we aspire to achieve?
 
 ## Mission
 Millions of people across the U.S. enjoy using federal performance information to succeed at tasks that accelerate the Nation's progress.
