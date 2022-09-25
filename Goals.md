@@ -50,4 +50,4 @@ We serve everyone interested in impacting what the Federal government achieves f
 
 **The Super User**
 
-> Professionals responsible for influencing the outcomes of government
+> Professionals responsible for influencing government's outcomes
