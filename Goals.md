@@ -33,7 +33,7 @@ If we could have any information in the world, we would track:
 * Understand their government's goals
 * Use federal performance information to assess the Nation's progress
 
-## Service Strategy
+## Service
 
 We serve everyone interested in impacting what the Federal government achieves for the American people. They hold the keys to the future we want, especially those who can take direct action in response to high-quality information about the U.S. government’s goals, progress, and results (Federal, state, and local public servants; Congressional staffers; and professionals working in advocacy or government affairs across a variety of industries).
 
