@@ -16,26 +16,19 @@ If we could have any information in the world, we would track:
 
 **% of the Federal workforce who:**
 
--Understand their agency's strategy and how the pieces fit together
-
--Understand how their role contributes to larger goals
-
--Increase their success by using federal performance information
-
--Increase cross-silo collaboration by using federal performance information
+*Understand their agency's strategy and how the pieces fit together
+*Understand how their role contributes to larger goals
+*Increase their success by using federal performance information
+*Increase cross-silo collaboration by using federal performance information
 
 **% of "people interested in impacting government" who:**
 
--Understand their government's strategy and how the pieces fit together
-
--Understand how they can contribute to the U.S. government's goals
-
--Use federal performance information to increase their success
-
--Use federal performance information to increase cross-silo collaboration
+*Understand their government's strategy and how the pieces fit together
+*Understand how they can contribute to the U.S. government's goals
+*Use federal performance information to increase their success
+*Use federal performance information to increase cross-silo collaboration
 
 **% of the general public who:**
 
--Understand their government's goals
-
--Use federal performance information to assess the Nation's progress
+*Understand their government's goals
+*Use federal performance information to assess the Nation's progress
