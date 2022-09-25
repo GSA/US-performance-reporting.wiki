@@ -47,3 +47,7 @@ We serve everyone interested in impacting what the Federal government achieves f
 4. Make it Smithsonian: Present information in ways that thrill people.
 
 5. Set the bar: the world's governments should look at U.S. Performance Reporting in awe.
+
+**The Super User**
+
+> Professionals responsible for influencing the outcomes of government
