@@ -1,4 +1,3 @@
-# Goals
 What do we want to achieve?
 
 ## Mission
