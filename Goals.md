@@ -35,7 +35,7 @@ If we could have any information in the world to detect success, we would track:
 
 ## Service
 
-We serve useful, high-quality information to everyone interested in impacting what the Federal government achieves for the American people. They hold the keys to the future we want, especially if they can readily convert detailsw about the U.S. government’s goals, progress, and results into action. Think Federal, state, and local public servants who need to coordinate; Congressional staffers analyzing the Federal government's activity in a specific policy area; researchers studying how ; professionals working in advocacy or government affairs across a variety of industries; .
+We serve useful, high-quality information to everyone interested in impacting what the Federal government achieves for the American people. They hold the keys to the future we want, especially if they can convert into action details about the U.S. government’s goals, progress, and results. Think Federal, state, and local public servants who need to coordinate; Congressional staffers monitoring the Federal government's implementation of a government-wide mandate; researchers studying the history of the U.S. strategic portfolio; and professionals working in advocacy or government affairs analyzing opportunities to influence the Nation's outcomes.
 
 **Design Principles**
 1. Help people succeed at tasks that accelerate the Nation's progress.
@@ -58,6 +58,6 @@ We serve useful, high-quality information to everyone interested in impacting wh
 |Professional responsible for analyzing opportunities to influence government     |* Identify fleeting opportunities to influence or contribute to Federal initiatives  * Connect the dots across a byzantine, rapidly evolving Federal portfolio|“My organization needs to influence the Federal government’s outcomes in a specific area. I’m 99% sure we’re missing key opportunities to shape the work, because the Federal government is a black box and everything is siloed. Where can I get better information about where to plug in?”                                            |
 |Professional responsible for focusing people on measurable results               |* Help people track meaningful metric-based indicators  * Meet stakeholder demands for data-driven action or monitoring                                       |“I need to help a group of people or community track a meaningful metric and act on the data as it changes. Where can I go to put this metric, where I can link to it and people will find and engage with it—especially people who share my goal?”                                                                                      |
 
-We are not the first people to innovate. Information about where that ship is headed is, so long as it 
+We are not the first people to innovate "intelligence about the Federal government."
 
 ## Government intelligence x social network x goal tracking x 
