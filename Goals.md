@@ -30,7 +30,7 @@ If we could have any information in the world to detect success, we would track:
 
 **% of the general public who:**
 
-* Understand their government's goals
+* Understand the Nation's key goals
 * Use federal performance information to assess the Nation's progress
 
 ## Service
