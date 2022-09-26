@@ -1,4 +1,4 @@
-What do we aspire to achieve?
+How do we connect the vision and our tactics?
 
 ## Vision
 Millions of people across the U.S. enjoy using federal performance information to succeed at tasks that accelerate the Nation's progress.
