@@ -8,4 +8,4 @@
 ### What is the reason for existing?
 We help the Nation join forces to solve challenges for the American people by building and diffusing knowledge about the U.S. government’s goals, progress, and results.
 
-Specifically, "U.S. Performance Reporting" refers to official knowledge about the performance of the Federal government, as collected through the authorities established under the [Government Performance and Results Modernization Act of 2010](https://www.congress.gov/bill/111th-congress/house-bill/2142).
+Specifically, "U.S. Performance Reporting" refers to official knowledge reported about the performance of the Federal government, as collected through the authorities established under the [Government Performance and Results Modernization Act of 2010](https://www.congress.gov/bill/111th-congress/house-bill/2142).
