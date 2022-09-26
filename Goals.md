@@ -35,7 +35,7 @@ If we could have any information in the world to detect success, we would track:
 
 ## Service
 
-We serve useful, high-quality information to everyone interested in impacting what the Federal government achieves for the American people. They hold the keys to the future we want, especially if they can convert into action details about the U.S. government’s goals, progress, and results. Think Federal, state, and local public servants who need to coordinate; Congressional staffers monitoring the Federal government's implementation of a government-wide mandate; researchers studying the history of the U.S. strategic portfolio; and professionals working in advocacy or government affairs analyzing opportunities to influence the Nation's outcomes.
+We serve useful, high-quality information to everyone interested in impacting what the Federal government achieves for the American people. They hold the keys to the future we want, especially if they can convert into action details about the U.S. government’s goals, progress, and results. Think Federal, state, and local public servants who need to coordinate; Congressional staffers monitoring the Federal government's implementation of a government-wide mandate; researchers studying the history of the U.S. strategic portfolio; journalists seeking context for a story; and professionals working in advocacy or government affairs analyzing opportunities to influence the Nation's outcomes.
 
 **Design Principles**
 1. Help people succeed at tasks that accelerate the Nation's progress.
