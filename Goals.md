@@ -35,7 +35,7 @@ If we could have any information in the world to detect success, we would track:
 
 ## Service
 
-We serve useful, high-quality information to everyone interested in impacting what the Federal government achieves for the American people. They hold the keys to the future we want, especially those who can take direct action with details about the U.S. government’s goals, progress, and results (Federal, state, and local public servants; Congressional staffers; researchers; and professionals working in advocacy or government affairs across a variety of industries).
+We serve useful, high-quality information to everyone interested in impacting what the Federal government achieves for the American people. They hold the keys to the future we want, especially if they can readily convert detailsw about the U.S. government’s goals, progress, and results into action. Think Federal, state, and local public servants who need to coordinate; Congressional staffers analyzing the Federal government's activity in a specific policy area; researchers studying how ; professionals working in advocacy or government affairs across a variety of industries; .
 
 **Design Principles**
 1. Help people succeed at tasks that accelerate the Nation's progress.
@@ -57,3 +57,7 @@ We serve useful, high-quality information to everyone interested in impacting wh
 |Formal and informal leader responsible for collective action toward a common goal|* Align their workforces or communities around the same goals  * Rally mass action and inspire self-organized collaboration                                   |“My job isn't to be the smartest person in the room who has all the answers. I need to architect the gameboard, such that as many people as possible know what our top priorities are and have permission to contribute the best of their expertise, knowledge, and skills. How do I align people everywhere around what really matters?”|
 |Professional responsible for analyzing opportunities to influence government     |* Identify fleeting opportunities to influence or contribute to Federal initiatives  * Connect the dots across a byzantine, rapidly evolving Federal portfolio|“My organization needs to influence the Federal government’s outcomes in a specific area. I’m 99% sure we’re missing key opportunities to shape the work, because the Federal government is a black box and everything is siloed. Where can I get better information about where to plug in?”                                            |
 |Professional responsible for focusing people on measurable results               |* Help people track meaningful metric-based indicators  * Meet stakeholder demands for data-driven action or monitoring                                       |“I need to help a group of people or community track a meaningful metric and act on the data as it changes. Where can I go to put this metric, where I can link to it and people will find and engage with it—especially people who share my goal?”                                                                                      |
+
+We are not the first people to innovate. Information about where that ship is headed is, so long as it 
+
+## Government intelligence x social network x goal tracking x 
