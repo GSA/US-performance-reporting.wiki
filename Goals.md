@@ -59,5 +59,3 @@ We serve useful, high-quality information to everyone interested in impacting wh
 |Professional responsible for focusing people on measurable results               |* Help people track meaningful metric-based indicators  * Meet stakeholder demands for data-driven action or monitoring                                       |“I need to help a group of people or community track a meaningful metric and act on the data as it changes. Where can I go to put this metric, where I can link to it and people will find and engage with it—especially people who share my goal?”                                                                                      |
 
 We are not the first people to innovate "intelligence about the Federal government."
-
-## Government intelligence x social network x goal tracking x 
