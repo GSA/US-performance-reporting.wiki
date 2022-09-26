@@ -63,8 +63,8 @@ We serve useful, high-quality information to everyone interested in impacting wh
 
 The Perfomance Management Line of Business (PMLoB) finances U.S. Performance Reporting. The PMLoB is an interagency fund Federal agencies pay into annually to resource the development and maintenance of government-wide infrastructure for performance reporting. The PMLoB was promulgated in 2013 to advance these objectives:
 
-* Develop Performance.gov into a GPRAMA-compliant data tool. This includes providing flexible solutions to meet GPRAMA machine-readability and Federal Program Inventory requirements by leveraging an incremental, phased approach.
-* Develop flexible and balanced approaches to provide OMB, Congress, and others a cohesive view of federal performance, while allowing individual agencies to provide specific performance information and perspective facilitating stakeholder understanding in a cost-effective manner.
-* Examine opportunities to leverage Performance.gov to streamline Agency reporting to OMB, OMB/Congressional reviews, and maximize workload efficiency and minimize burden.
-* Evaluate options to leverage Performance.gov as a tool to promote collaboration and knowledge sharing (may include unique agency data) across the federal performance community.
-* Provide a government-wide capacity that complements agency performance management activities and systems in a cost-effective manner.
+_* Develop Performance.gov into a GPRAMA-compliant data tool. This includes providing flexible solutions to meet GPRAMA machine-readability and Federal Program Inventory requirements by leveraging an incremental, phased approach._
+_* Develop flexible and balanced approaches to provide OMB, Congress, and others a cohesive view of federal performance, while allowing individual agencies to provide specific performance information and perspective facilitating stakeholder understanding in a cost-effective manner._
+_* Examine opportunities to leverage Performance.gov to streamline Agency reporting to OMB, OMB/Congressional reviews, and maximize workload efficiency and minimize burden._
+_* Evaluate options to leverage Performance.gov as a tool to promote collaboration and knowledge sharing (may include unique agency data) across the federal performance community._
+_* Provide a government-wide capacity that complements agency performance management activities and systems in a cost-effective manner._
