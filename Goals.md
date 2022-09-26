@@ -23,7 +23,7 @@ If we could have any information in the world to detect success, we would track:
 
 **% of "people interested in impacting government" who:**
 
-* Understand their government's strategy and how the pieces fit together
+* Understand the Nation's strategy and how the pieces fit together
 * Understand how they can contribute to the U.S. government's goals
 * Use federal performance information to increase their success
 * Use federal performance information to increase cross-silo collaboration
