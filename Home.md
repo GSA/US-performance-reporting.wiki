@@ -8,6 +8,8 @@
 ### What is the reason for existing?
 We help the Nation join forces to solve challenges for the American people by building and diffusing knowledge about the U.S. government’s goals, progress, and results.
 
+We fulfill the law, which requires the Federal government must make. We aim to go a step a further: fulfill that function and work to convert that information into progress for the Nation. 
+
 ### What should the world look like when we succeed?
 Millions of people across the U.S. enjoy using federal performance information to succeed at tasks that accelerate the Nation's progress.
 
