@@ -12,7 +12,7 @@ Millions of people across the U.S. enjoy using federal performance information t
 ## How might this world emerge in data?
 **Aspirational measures**
 
-If we could have any information in the world, we would track:
+If we could have any information in the world to detect success, we would track:
 
 **% of the Federal workforce who:**
 
