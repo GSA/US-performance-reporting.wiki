@@ -1,7 +1,3 @@
-![ahhhh (1)](https://user-images.githubusercontent.com/18745563/193479198-df798ffc-a3f4-4a0e-a3d1-1b002cfdbadc.png)
-
-_Find Your Way to Impact_
-
 ## Overview
 
 **Customer segment:** Super Users (Professionals Responsible for Influencing Government's Outcomes)
