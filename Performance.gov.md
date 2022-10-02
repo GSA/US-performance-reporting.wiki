@@ -1,6 +1,7 @@
 
+![vision-thumbnail](https://user-images.githubusercontent.com/18745563/193479167-72c779af-db95-469a-8789-b02b304aa8bc.png)
+
 The Great Experiment at Work
-![DALL·E 2022-08-13 23 01](https://user-images.githubusercontent.com/18745563/193479127-aa246aef-5659-4048-a6c1-756b0f986cc9.png)
 
 ## Overview
 
