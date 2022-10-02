@@ -1,5 +1,5 @@
 
-![vision-thumbnail](https://user-images.githubusercontent.com/18745563/193479167-72c779af-db95-469a-8789-b02b304aa8bc.png)
+![ahhhh (1)](https://user-images.githubusercontent.com/18745563/193479198-df798ffc-a3f4-4a0e-a3d1-1b002cfdbadc.png)
 
 The Great Experiment at Work
 
