@@ -1,5 +1,3 @@
-How do we connect vision and tactics?
-
 ## Vision
 Millions of people across the U.S. enjoy using federal performance information to succeed at tasks that accelerate the Nation's progress.
 
