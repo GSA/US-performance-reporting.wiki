@@ -32,7 +32,8 @@ If we could have any information in the world, we would track:
 * Understand the Nation's key goals
 * Use federal performance information to assess the Nation's progress
 
-**Design Principles**
+## Design Principles
+
 1. Help people succeed at tasks that accelerate the Nation's progress.
 
 2. Follow the evidence on what helps complex organizations achieve their signature goals.
