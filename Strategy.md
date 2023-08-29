@@ -33,7 +33,7 @@ If we could have any information in the world, we would track:
 
 ## Performance.gov
 
-**Customer segment:** Civil society professionals responsible for influencing government's outcomes
+**Target customer:** Civil society professionals responsible for influencing government's outcomes
 
 **Market size:** Local and state officials x Government affairs professionals x Federal employees x Congressional staffers x advocacy groups x researchers x journalists x activists x concerned citizens
 
