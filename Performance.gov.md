@@ -25,7 +25,7 @@ People who want to influence what the Federal government achieves for the Americ
 * Activists
 * Concerned citizens
 
-## Key User Flow
+## Key user flow
 
 Federal teams—who we consider Creators—set up public channels for showcasing their goals, metrics, and calls-to-action (all of which must be connected to specific agencies and plans) and use the platform to grow cross-silo audiences interested in taking coordinated, data-driven action.
 
@@ -47,8 +47,32 @@ At minimum, the teams responsible for the Federal government’s top strategic i
 * Preview your Performance.gov profile, then Publish it to Performance.gov. Watch as “goal allies” discover the profile and engage with your performance content, reviewing metric progress and taking recommended action. Monitor engagement via a dashboard
 * Update often to keep your community of goal allies engaged and focused
 
+## Key user stories
+* As a civil society professional, I want to find U.S. strategic initiatives related to the issues I manage, so that I can align my organization’s work with the Federal government’s priorities and identify stakeholders working toward similar goals.
+* As a civil society professional, I want to discover relevant opportunities to participate in the progress of U.S. strategic goals, so that I can contribute my expertise to national projects and better advocate for my organization's interests and the communities we serve.
+* As a civil society professional, I want to review performance metrics used to measure progress toward U.S. strategic goals related to the issues I manage, so that I can…
+> * Ensure our organization's efforts are aligned with national metrics and benchmarks
+> * Understand how these KPIs reflect real-world change and impact on the issues we care about
+> * Identify potential gaps in measurement and advocate for more inclusive or comprehensive metrics
+> * Adapt these metrics for our internal monitoring and evaluation purposes
+> * Use these data to inform our strategic planning and goal-setting processes
+* As a civil society professional, I want to review what the teams responsible for achieving U.S. strategic goals are saying about progress, so that I can gain first-hand insights and learn directly from their strategies and experiences.
+* As a civil society professional, I want to subscribe to updates about the U.S. strategic initiatives related to the issues I manage, so that I can stay informed about Federal efforts, policies, and progress that may affect my organization's work.
+* As a member of the Performance.gov communications team, I want to easily create, edit, tag, and publish blog posts on our platform, so that I can effectively share updates, achievements, and insights related to U.S. strategy execution with our audience in a timely manner.
+* As a civil society professional, I want to read the Performance.gov blog for strategic advice and expert, research-based insights, so that I can stay at the forefront of effective practices and elevate our organization's influence on U.S. strategic goals.
+* As a data user, I want to obtain the data behind Performance.gov in a machine-readable format and review related documentation, so that I can easily and confidently repurpose it for my own needs.
 
+## Key outputs
+1. **The U.S. government’s strategic intent**, as codified in the President’s Management Agenda, Federal agencies’ strategic plans, and plans related to select White House priorities
+2. **Performance data**, encompassing the statistics, metrics, and contextual details that help people evaluate progress toward committed goals, including customer satisfaction data on the Federal government’s most popular services
+3. **Calls-to-action**, developed by public experts to distill useful ways in which communities can contribute to the success of the Nation’s agenda
+4. **Stories** from the trenches that capture lessons learned and humanize the Great Experiment.
+5. **Resources** for civic managers, including digital guides, expert advice, and community events
 
+## Mission outcomes
+1. **Increased strategic visibility.** Increase the % of American society who is aware of the Federal government’s strategic goals and how they can contribute.
+2. **More collective action from people who can help the U.S. strategic portfolio succeed.** Increase the number of strategically-aligned actions taken by the workforce and civil society, multiplying the resources, collaboration, and people applied to top civic priorities.
+3. **More strategic progress.** Accelerate progress toward the PMA and the U.S. government’s strategic portfolio—key results are more likely to be achieved, more quickly, and with more impact, because Performance.gov is driving mass awareness and data-driven action across sectors.
 
 
 
