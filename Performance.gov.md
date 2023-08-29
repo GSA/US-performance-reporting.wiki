@@ -14,7 +14,7 @@ The [Government Performance and Results Act of 2010](https://www.govinfo.gov/app
 * Because these tasks are too hard, the Federal government misses key opportunities to apply collective, cohesive action to the Nation’s challenges, making it harder deliver results for the American people
 
 ## Target customer
-People who want to influence what the government achieves for the American people, especially because it’s their job. That tends to be civil society professionals, including:
+People who want to influence what the Federal government achieves for the American people, especially because it’s their job. That tends to be civil society professionals, including:
 * Federal employees
 * Local and state officials
 * Government affairs professionals
