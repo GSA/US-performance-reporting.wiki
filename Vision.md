@@ -43,7 +43,7 @@ If we could have any information in the world, we would track:
 
 5. Set the bar: the world's governments should look at U.S. Performance Reporting in awe.
 
-## Funding
+## Program Charter
 
 The Perfomance Management Line of Business (PMLoB) finances U.S. Performance Reporting. The PMLoB is an interagency fund Federal agencies pay into annually to resource the development and maintenance of government-wide infrastructure for performance reporting. The PMLoB was promulgated in 2013 to advance these objectives:
 
